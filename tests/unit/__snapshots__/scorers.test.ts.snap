@@ -1,0 +1,9 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`performances > random performances cover the whole range of singers 1`] = `
+[
+  65,
+  75,
+  81,
+]
+`;
